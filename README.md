@@ -1,2 +1,2 @@
-# truespend-api
-TrueSpend expense tracker - FastAPI backend
+# spendcal-api
+SpendCal expense tracker - FastAPI backend
